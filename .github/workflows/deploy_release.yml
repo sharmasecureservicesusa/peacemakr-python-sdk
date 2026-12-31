@@ -1,11 +1,6 @@
 name: Upload Python Package
 
-on:
-  push:
-    tags:
-      - 'v*' # Push events to matching v*, i.e. v1.0, v20.15.10
-# on: [push] <- this will release every push, careful
-
+on: workflow_dispatch
 jobs:
   deploy:
     runs-on: ubuntu-latest
